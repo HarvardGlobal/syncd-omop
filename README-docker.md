@@ -105,7 +105,7 @@ docker compose run --rm r Rscript -e 'for (p in c("ETLSyntheaBuilder","Achilles"
 Check that the database is reachable:
 
 ```bash
-docker compose run --rm r psql -c 'SELECT current_database(), current_user;'
+docker compose run --rm r scripts/psql.sh -c 'SELECT current_database(), current_user;'
 ```
 
 ---
